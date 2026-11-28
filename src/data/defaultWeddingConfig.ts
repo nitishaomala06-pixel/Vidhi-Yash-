@@ -243,7 +243,7 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
     },
     {
       id: 'photo-2',
-      url: '/src/assets/images/WhatsApp%20Image%202026-10-19%20at%2018.47.58.jpeg',
+      url: '/src/assets/images/couple2.jpeg',
       caption: 'Beautiful Moments Together',
       category: 'Couple',
     },
