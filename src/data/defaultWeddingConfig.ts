@@ -6,9 +6,9 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
   brideHeading: 'The Bride',
   groomHeading: 'The Groom',
   brideBio:
-    'Meet Dr. Vidhi Khinvesra, a beautiful soul who understands the mind, embraces wellness, and believes in the harmony of life.\n\nA Psychologist by profession and a Yoga Teacher by passion, she is all set to begin her beautiful journey of togetherness.',
+    'Meet Dr. Vidhi Khinvesra A compassionate Physiotherapist by profession and a Yoga enthusiast by passion, Dr. Vidhi Khinvesra believes in the harmony of health, wellness, and mindful living. With a deep love for healing and holistic well-being, she is dedicated to inspiring others to embrace a healthier and more balanced lifestyle. With grace, kindness, and a zest for life, she brings positive energy wherever she goes.',
   groomBio:
-    "An entrepreneur with a creative vision and a passion for storytelling, Yash Kothari (MBA) leads the world of media and advertising across Australia and India.\n\nNow, he's ready to create his most beautiful story yet — a lifetime of love and togetherness.",
+    "The Groom – Yash Kothari An MBA graduate and dynamic entrepreneur, Yash Kothari is the founder of Fameofname, a digital marketing company operating across Australia and India. With a passion for creativity, innovation, and entrepreneurship, he helps businesses and brands build their identity, strengthen their digital presence, and reach greater heights through effective marketing and brand promotion. A visionary professional with an entrepreneurial spirit, he believes in turning ideas into impactful brands.",
   ganeshDevanagariLine: '|| श्री गणेशाय नमः ||',
   ganeshTitle: 'Shri Ganeshaya Namah',
   welcomeLeadIn: "You're Invited",
