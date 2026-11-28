@@ -236,13 +236,13 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
   ],
     photos: [
     {
-      id: 'photo-1',
+      id: 'couple-photo-1',
       url: '/src/assets/images/911088a5-02cf-4d4c-aa29-6a536ee72d51.jpg',
       caption: 'Vidhi & Yash',
       category: 'Couple',
     },
     {
-      id: 'photo-2',
+      id: 'couple-photo-2',
       url: '/src/assets/images/couple2.jpeg',
       caption: 'Beautiful Moments Together',
       category: 'Couple',
