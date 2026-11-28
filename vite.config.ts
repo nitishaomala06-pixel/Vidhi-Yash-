@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/vidhi-yash-weeding/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
