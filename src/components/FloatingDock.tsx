@@ -1,5 +1,6 @@
+
 import React from 'react';
-import { Music, Pause, Play, SlidersHorizontal } from 'lucide-react';
+import { Music, Pause, Play } from 'lucide-react';
 import { WeddingConfig } from '../types/wedding';
 
 interface FloatingDockProps {
@@ -13,20 +14,9 @@ export const FloatingDock: React.FC<FloatingDockProps> = ({
   config,
   isMusicPlaying,
   onToggleMusic,
-  onOpenCustomize,
 }) => {
   return (
     <div className="fixed bottom-4 right-4 z-30 flex items-center gap-2 max-w-[calc(100vw-2rem)]">
-      <button
-        type="button"
-        onClick={onOpenCustomize}
-        className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[42px] bg-[#FAF6EF]/95 backdrop-blur-md border border-[#C69B45]/50 hover:border-[#4A0E1C] text-[#4A0E1C] text-xs font-semibold shadow-md transition-colors cursor-pointer whitespace-nowrap shrink-0"
-        title="Customize Wedding Details"
-      >
-        <SlidersHorizontal className="w-3.5 h-3.5 text-[#A97E2A]" />
-        <span className="hidden sm:inline">Customize</span>
-      </button>
-
       <button
         type="button"
         onClick={onToggleMusic}
