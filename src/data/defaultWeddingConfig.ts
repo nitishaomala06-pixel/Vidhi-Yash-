@@ -87,7 +87,7 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
   rsvpHeading: "We Can't Wait to Celebrate With You",
   rsvpSubheading:
     'Kindly share your confirmation and the ceremonies you will be attending so our families can welcome you with heartfelt hospitality.',
-  rsvpWhatsappNumber: '919876543210',
+  rsvpWhatsappNumber: '917016867091',
   thankYouMessage: '"With so much love, we can\'t wait to celebrate with you."',
   thankYouSignoff: 'With Love,',
   thankYouSubtext:
