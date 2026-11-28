@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { SlidersHorizontal } from 'lucide-react';
 import { WeddingConfig } from '../types/wedding';
 import {
   CornerFiligree,
@@ -16,7 +15,6 @@ interface InvitationCardSectionProps {
 
 export const InvitationCardSection: React.FC<InvitationCardSectionProps> = ({
   config,
-  onOpenCustomize,
 }) => {
   const [heroImgError, setHeroImgError] = useState(false);
 
@@ -82,14 +80,6 @@ export const InvitationCardSection: React.FC<InvitationCardSectionProps> = ({
               >
                 Explore Celebrations
               </a>
-              <button
-                type="button"
-                onClick={onOpenCustomize}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[44px] border border-[#E6CE97]/50 hover:border-[#E6CE97] bg-[#320812]/50 text-[#FAF6EF] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
-              >
-                <SlidersHorizontal className="w-4 h-4 text-[#E6CE97]" />
-                <span>Customize Invitation</span>
-              </button>
             </div>
           </motion.div>
         </div>
