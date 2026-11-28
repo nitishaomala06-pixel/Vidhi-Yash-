@@ -234,5 +234,18 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
     },
   ],
-  photos: [],
+    photos: [
+    {
+      id: 'photo-1',
+      url: '/src/assets/images/911088a5-02cf-4d4c-aa29-6a536ee72d51.jpg',
+      caption: 'Vidhi & Yash',
+      category: 'Couple',
+    },
+    {
+      id: 'photo-2',
+      url: '/src/assets/images/WhatsApp%20Image%202026-10-19%20at%2018.47.58.jpeg',
+      caption: 'Beautiful Moments Together',
+      category: 'Couple',
+    },
+  ],
 };
