@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Calendar, Check, MapPin, Pencil, X } from 'lucide-react';
+import { Calendar, MapPin } from 'lucide-react';
 import { WeddingConfig, WeddingEvent } from '../types/wedding';
 import { CornerFiligree, EventIllustration, LotusMandalaDivider } from './RoyalMotifs';
 
@@ -11,10 +11,9 @@ interface CelebrationsSectionProps {
 
 export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
   config,
-  onUpdateEvent,
 }) => {
   const [dayFilter, setDayFilter] = useState<'all' | 'day1' | 'day2'>('all');
-  const [editingEvent, setEditingEvent] = useState<WeddingEvent | null>(null);
+
 
   const dayOneEvents = config.events.filter((ev) => ev.dayGroup === 'day1');
   const dayTwoEvents = config.events.filter((ev) => ev.dayGroup === 'day2');
@@ -22,12 +21,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
   const buildMapsUrl = (query: string) =>
     `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`;
 
-  const handleSaveEdit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!editingEvent) return;
-    onUpdateEvent(editingEvent);
-    setEditingEvent(null);
-  };
+  
 
   const renderEventCard = (event: WeddingEvent, index: number) => {
     const isSangeet = event.themeVariant === 'sangeet';
@@ -129,19 +123,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                 <span>{event.dateTimeDisplay}</span>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setEditingEvent({ ...event })}
-                className={`inline-flex items-center gap-1 text-xs py-1 px-2.5 border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-                  isSangeet
-                    ? 'border-[#C69B45]/40 text-[#E6CE97]/85 hover:text-[#FAF6EF] hover:border-[#E6CE97]'
-                    : 'border-[#C69B45]/35 text-[#685457] hover:text-[#4A0E1C] hover:border-[#4A0E1C]/50'
-                }`}
-                aria-label={`Edit ${event.name}`}
-              >
-                <Pencil className="w-3 h-3" />
-                <span>Edit</span>
-              </button>
+            
             </div>
 
             {/* Event Illustration + Heading + Subtitle */}
@@ -419,148 +401,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
         <LotusMandalaDivider className="mt-16 max-w-sm mx-auto" />
       </div>
 
-      {/* Inline Event Editor Modal */}
-      {editingEvent && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#231416]/70 backdrop-blur-sm p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="edit-event-title"
-        >
-          <div className="w-full max-w-lg border border-[#C69B45]/50 bg-[#FAF6EF] p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
-            <div className="flex items-center justify-between mb-6 pb-3 border-b border-[#C69B45]/25">
-              <h3 id="edit-event-title" className="font-serif text-2xl font-semibold text-[#4A0E1C]">
-                Edit Event Details
-              </h3>
-              <button
-                type="button"
-                onClick={() => setEditingEvent(null)}
-                className="w-9 h-9 inline-flex items-center justify-center text-[#5A4246] hover:text-[#231416] cursor-pointer"
-                aria-label="Close editor"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <form onSubmit={handleSaveEdit} className="space-y-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs font-semibold text-[#231416] mb-1">
-                    Event Name
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    value={editingEvent.name}
-                    onChange={(e) => setEditingEvent({ ...editingEvent, name: e.target.value })}
-                    className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-[#231416] mb-1">
-                    Subtitle
-                  </label>
-                  <input
-                    type="text"
-                    value={editingEvent.subtitle}
-                    onChange={(e) =>
-                      setEditingEvent({ ...editingEvent, subtitle: e.target.value })
-                    }
-                    className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-[#231416] mb-1">
-                  Date &amp; Time
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={editingEvent.dateTimeDisplay}
-                  onChange={(e) =>
-                    setEditingEvent({ ...editingEvent, dateTimeDisplay: e.target.value })
-                  }
-                  className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-[#231416] mb-1">
-                  Venue
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={editingEvent.venue}
-                  onChange={(e) => setEditingEvent({ ...editingEvent, venue: e.target.value })}
-                  className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-[#231416] mb-1">
-                  Intro Highlight
-                </label>
-                <input
-                  type="text"
-                  value={editingEvent.introDescription ?? ''}
-                  onChange={(e) =>
-                    setEditingEvent({ ...editingEvent, introDescription: e.target.value })
-                  }
-                  className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-[#231416] mb-1">
-                  Main Description
-                </label>
-                <textarea
-                  rows={5}
-                  required
-                  value={editingEvent.description}
-                  onChange={(e) =>
-                    setEditingEvent({ ...editingEvent, description: e.target.value })
-                  }
-                  className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-[#231416] mb-1">
-                  Google Maps Query
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={editingEvent.mapQuery}
-                  onChange={(e) => setEditingEvent({ ...editingEvent, mapQuery: e.target.value })}
-                  className="w-full border border-[#C69B45]/45 bg-white px-3.5 py-2 text-sm text-[#231416] focus:outline-none focus:border-[#4A0E1C]"
-                />
-              </div>
-
-              <div className="flex items-center justify-end gap-3 pt-3">
-                <button
-                  type="button"
-                  onClick={() => setEditingEvent(null)}
-                  className="px-4 py-2 text-sm font-medium text-[#5A4246] hover:text-[#231416] cursor-pointer"
-                >
-                  Cancel
-                </button>
-                <button
-                  type="submit"
-                  className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#4A0E1C] hover:bg-[#631629] text-[#FAF6EF] text-sm font-medium cursor-pointer"
-                >
-                  <Check className="w-4 h-4" />
-                  <span>Save Changes</span>
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
+     
     </section>
   );
 };
