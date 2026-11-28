@@ -1,6 +1,6 @@
-import React, { useRef, useState } from 'react';
+import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Expand, Heart, ImagePlus, X } from 'lucide-react';
+import { Expand, Heart, X } from 'lucide-react';
 import { GalleryPhoto, WeddingConfig } from '../types/wedding';
 import { CornerFiligree, LotusMandalaDivider } from './RoyalMotifs';
 
@@ -11,36 +11,13 @@ interface OurStorySectionProps {
 
 export const OurStorySection: React.FC<OurStorySectionProps> = ({
   config,
-  onSetPhotoAtSlot,
 }) => {
   const [lightboxPhoto, setLightboxPhoto] = useState<GalleryPhoto | null>(null);
-  const slot1InputRef = useRef<HTMLInputElement | null>(null);
-  const slot2InputRef = useRef<HTMLInputElement | null>(null);
-
   const photo1 =
     config.photos.find((p) => p.id === 'couple-photo-1') ?? config.photos[0];
   const photo2 =
-    config.photos.find((p) => p.id === 'couple-photo-2') ??
-    (photo1?.id === 'couple-photo-1' ? config.photos[1] : undefined);
-
-  const handleFileChange = (slotIndex: 0 | 1, file: File | undefined) => {
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      if (typeof reader.result !== 'string') return;
-      const defaultCaption =
-        slotIndex === 0
-          ? `${config.brideName} & ${config.groomName} — Standing Together`
-          : `${config.brideName} & ${config.groomName} — Romantic Moment`;
-      onSetPhotoAtSlot(slotIndex, {
-        id: `couple-photo-${slotIndex + 1}`,
-        url: reader.result,
-        caption: defaultCaption,
-        category: 'Couple Portrait',
-      });
-    };
-    reader.readAsDataURL(file);
-  };
+    config.photos.find((p) => p.id === 'couple-photo-2' && p.id !== photo1?.id) ??
+    config.photos.find((p) => p.id !== photo1?.id);
 
   const brideParagraphs = config.brideBio.split(/\n\s*\n/).filter(Boolean);
   const groomParagraphs = config.groomBio.split(/\n\s*\n/).filter(Boolean);
@@ -67,22 +44,6 @@ export const OurStorySection: React.FC<OurStorySectionProps> = ({
             Meet {config.brideName} and {config.groomName}, stepping into a lifetime of love, harmony, and shared dreams.
           </p>
         </div>
-
-        {/* Hidden Inputs for Original Photo Slots */}
-        <input
-          ref={slot1InputRef}
-          type="file"
-          accept="image/*"
-          className="hidden"
-          onChange={(e) => handleFileChange(0, e.target.files?.[0])}
-        />
-        <input
-          ref={slot2InputRef}
-          type="file"
-          accept="image/*"
-          className="hidden"
-          onChange={(e) => handleFileChange(1, e.target.files?.[0])}
-        />
 
         {/* Editorial Row 1: The Bride — Vidhi Khinvesra + Photograph 1 */}
         <motion.div
@@ -117,17 +78,7 @@ export const OurStorySection: React.FC<OurStorySectionProps> = ({
                   <p className="font-serif text-2xl text-[#4A0E1C] mb-1.5">
                     Couple Photograph 1
                   </p>
-                  <p className="text-xs sm:text-sm text-[#5A4246] max-w-xs mb-5">
-                    Upload the original photograph of {config.brideName} &amp; {config.groomName} standing together in front of the red rose heart decoration.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => slot1InputRef.current?.click()}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[42px] bg-[#4A0E1C] hover:bg-[#631629] text-[#FAF6EF] text-xs sm:text-sm font-medium transition-colors cursor-pointer"
-                  >
-                    <ImagePlus className="w-4 h-4 text-[#E6CE97]" />
-                    <span>Upload Photograph 1</span>
-                  </button>
+                  <p className="text-xs sm:text-sm text-[#5A4246] max-w-xs">Photograph coming soon.</p>
                 </div>
               )}
             </div>
@@ -207,17 +158,7 @@ export const OurStorySection: React.FC<OurStorySectionProps> = ({
                   <p className="font-serif text-2xl text-[#4A0E1C] mb-1.5">
                     Couple Photograph 2
                   </p>
-                  <p className="text-xs sm:text-sm text-[#5A4246] max-w-xs mb-5">
-                    Upload the original photograph of {config.brideName} &amp; {config.groomName} in a romantic pose in front of the red rose heart decoration.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => slot2InputRef.current?.click()}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[42px] bg-[#4A0E1C] hover:bg-[#631629] text-[#FAF6EF] text-xs sm:text-sm font-medium transition-colors cursor-pointer"
-                  >
-                    <ImagePlus className="w-4 h-4 text-[#E6CE97]" />
-                    <span>Upload Photograph 2</span>
-                  </button>
+                  <p className="text-xs sm:text-sm text-[#5A4246] max-w-xs">Photograph coming soon.</p>
                 </div>
               )}
             </div>
