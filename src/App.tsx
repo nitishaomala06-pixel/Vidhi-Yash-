@@ -15,6 +15,7 @@ import { LocationSection } from './components/LocationSection';
 import { RsvpSection } from './components/RsvpSection';
 import { ThankYouFooter } from './components/ThankYouFooter';
 import { GuestbookSection } from './components/GuestbookSection';
+import { CoupleQuizSection } from './components/CoupleQuizSection';
 import { FloatingDock } from './components/FloatingDock';
 
 const RSVP_STORAGE_KEY = 'vidhi_yash_wedding_rsvps_v1';
@@ -135,7 +136,7 @@ export default function App() {
           config={config}
           onSetPhotoAtSlot={() => {}}
         />
-
+<CoupleQuizSection />
       <GuestbookSection />
 
 <LocationSection config={config} />
