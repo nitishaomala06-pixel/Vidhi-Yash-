@@ -136,7 +136,9 @@ export default function App() {
           onSetPhotoAtSlot={() => {}}
         />
 
-        <LocationSection config={config} />
+      <GuestbookSection />
+
+<LocationSection config={config} />
 
         <RsvpSection
           config={config}
@@ -144,7 +146,6 @@ export default function App() {
           onSubmitRsvp={handleSubmitRsvp}
           onDeleteRsvp={handleDeleteRsvp}
         />
-        <GuestbookSection />
       </main>
 
       <ThankYouFooter config={config} />
