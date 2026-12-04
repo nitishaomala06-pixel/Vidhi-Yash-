@@ -14,6 +14,7 @@ import { OurStorySection } from './components/OurStorySection';
 import { LocationSection } from './components/LocationSection';
 import { RsvpSection } from './components/RsvpSection';
 import { ThankYouFooter } from './components/ThankYouFooter';
+import { GuestbookSection } from './components/GuestbookSection';
 import { FloatingDock } from './components/FloatingDock';
 
 const RSVP_STORAGE_KEY = 'vidhi_yash_wedding_rsvps_v1';
@@ -143,6 +144,7 @@ export default function App() {
           onSubmitRsvp={handleSubmitRsvp}
           onDeleteRsvp={handleDeleteRsvp}
         />
+        <GuestbookSection />
       </main>
 
       <ThankYouFooter config={config} />
