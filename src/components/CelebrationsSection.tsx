@@ -58,7 +58,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-50px' }}
         transition={{ duration: 0.55, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] }}
-        className={`relative overflow-hidden border p-6 sm:p-8 flex flex-col h-full transition-all duration-300 ${cardSurfaceClass}`}
+        className={`relative overflow-hidden border p-6 sm:p-8 flex flex-col h-full transition-all duration-300 ${cardSurfaceClass} ${event.dayGroup === 'day2' && index === dayTwoEvents.length - 1 && dayTwoEvents.length % 2 === 1 ? 'lg:col-span-2' : ''}`}
       >
         {/* Haldi Bright Yellow Sunshine Glow */}
         {isHaldi && (
@@ -141,11 +141,20 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                     : 'bg-[#F3ECE0] border-[#C69B45]/35'
                 }`}
               >
+                {event.id === 'baarat' ? (
+                  <svg viewBox="0 0 48 48" className="w-12 h-12" fill="none" stroke="#9F1239" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M7 17Q24 -1 41 17Z M24 17V23 M10 17V21 M38 17V21 M17 17V20 M31 17V20" fill="#F3D7A0"/>
+                    <path d="M12 37L15 27L23 25L29 29L35 21L40 24L38 31L33 33L31 42M15 35L12 42M22 35L23 42M31 35L35 42M15 28L8 25L6 32"/>
+                    <path d="M18 27L19 21L25 21L27 28" fill="#C69B45"/><circle cx="22" cy="18" r="3" fill="#F3D7A0"/>
+                    <path d="M18 16Q22 10 26 16M36 21L36 17L39 21"/>
+                  </svg>
+                ) : (
                 <EventIllustration
                   type={event.illustration}
                   lightMode={isSangeet}
                   className="w-12 h-12"
                 />
+                )}
               </div>
 
               <div>
@@ -319,7 +328,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
       <div className="mx-auto max-w-7xl">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <p className="text-xs tracking-[0.24em] uppercase text-[#A97E2A] font-medium mb-3">
-            The Four Functions
+            The Five Functions
           </p>
           <h2
             id="celebrations-heading"
@@ -370,7 +379,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                 DAY ONE
               </p>
               <h3 className="font-serif text-3xl sm:text-4xl font-semibold text-[#4A0E1C]">
-                Friday, 16 January 2027
+                Saturday, 16 January 2027
               </h3>
             </div>
 
@@ -388,7 +397,7 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
                 DAY TWO
               </p>
               <h3 className="font-serif text-3xl sm:text-4xl font-semibold text-[#4A0E1C]">
-                Saturday, 17 January 2027
+                Sunday, 17 January 2027
               </h3>
             </div>
 
