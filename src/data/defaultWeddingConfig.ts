@@ -73,7 +73,7 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
     {
       id: 'style-your-celebrations',
       title: 'STYLE YOUR CELEBRATIONS',
-      body: 'With four beautiful functions spread across two days, opt for light, breezy outfits for the daytime celebrations (Haldi and Varmala), and bring out your glamorous, heavily embellished looks for the evening festivities (Sangeet and Pheras).',
+      body: 'With five beautiful functions spread across two days, opt for light, breezy outfits for the daytime celebrations (Haldi, Baarat and Varmala), and bring out your glamorous, heavily embellished looks for the evening festivities (Sangeet and Phere).',
     },
     {
       id: 'come-with-an-appetite',
@@ -101,13 +101,13 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       id: 'haldi',
       dayGroup: 'day1',
       dayHeading: 'DAY ONE',
-      dayDateLabel: 'Friday, 16 January 2027',
+      dayDateLabel: 'Saturday, 16 January 2027',
       name: 'HALDI',
       subtitle: 'An afternoon of sunshine, flowers & beautiful beginnings.',
       introDescription:
         'A celebration painted in shades of yellow, filled with fragrant flowers, cheerful laughter and endless joy. 🌼',
       timing: 'Morning',
-      dateTimeDisplay: 'Friday, 16 January 2027 | Morning',
+      dateTimeDisplay: 'Saturday, 16 January 2027 | Morning',
       venue: 'Krishna Resort, Chikhli, Gujarat',
       description:
         'Haldi is a beautiful tradition that blesses the bride and groom with love, prosperity and happiness as they prepare to begin their forever together. While the traditional turmeric ceremony will be a special, intimate moment for Vidhi and Yash, the celebrations are for everyone!\n\nThink showers of flowers, fun-filled games, music, dancing and moments worth capturing. Come dressed in your brightest smiles, bring your energy and get ready to make memories that will stay with us long after the celebrations end.\n\nAnd of course, a delicious lunch awaits to make the morning even more special. ❤️',
@@ -130,13 +130,13 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       id: 'sangeet',
       dayGroup: 'day1',
       dayHeading: 'DAY ONE',
-      dayDateLabel: 'Friday, 16 January 2027',
+      dayDateLabel: 'Saturday, 16 January 2027',
       name: 'SANGEET',
       subtitle: 'An evening of rhythm, romance & unforgettable celebrations.',
       introDescription:
         'As the sun sets, the magic begins! Get ready for a night filled with music, laughter, spectacular performances and endless dancing as we celebrate the beautiful union of Vidhi and Yash. ✨',
       timing: 'Evening',
-      dateTimeDisplay: 'Friday, 16 January 2027 | Evening',
+      dateTimeDisplay: 'Saturday, 16 January 2027 | Evening',
       venue: 'Krishna Resort, Chikhli, Gujarat',
       description:
         'Under the warm glow of candles and a dreamy coffee-inspired ambience, let the evening unfold into a celebration of love, music and togetherness. From heartfelt performances to dance-floor madness, every moment is meant to be enjoyed, celebrated and cherished.\n\nThis is your night to dress up, sparkle and shine!',
@@ -167,16 +167,47 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
     },
     {
+      id: 'baarat',
+      dayGroup: 'day2',
+      dayHeading: 'DAY TWO',
+      dayDateLabel: 'Sunday, 17 January 2027',
+      name: 'BAARAT',
+      subtitle: 'A royal arrival filled with music, dance & celebration.',
+      introDescription:
+        'Get ready to welcome Yash with the beats of the dhol, joyful dancing and festive celebrations!',
+      timing: 'Before Varmala',
+      dateTimeDisplay: 'Sunday, 17 January 2027 | Before Varmala',
+      venue: 'Krishna Resort, Chikhli, Gujarat',
+      description:
+        'Join us for the grand Baarat as Yash makes his majestic arrival, surrounded by family and friends. With lively music, dhol beats and endless dancing, let us celebrate this joyful tradition in true Marwadi style. Bring your brightest smiles and best dance moves as we welcome the groom before the Varmala ceremony.',
+      dressCodeTitle: 'DRESS CODE · Shades of Love ❤️',
+      dressCodeIntro:
+        'Think rich, vibrant and festive hues that complement the beauty of the occasion.',
+      dressCodeClosingLines: [
+        'Come dressed in your favourite festive shade and get ready to dance your heart out!',
+      ],
+      swatches: [
+        { label: 'Red', color: '#B91C1C' },
+        { label: 'Maroon', color: '#5C1124' },
+        { label: 'Rust', color: '#B45309' },
+        { label: 'Dark Pink', color: '#BE185D' },
+        { label: 'Coral', color: '#F26B5B' },
+      ],
+      illustration: 'varmala',
+      themeVariant: 'varmala',
+      mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
+    },
+    {
       id: 'varmala',
       dayGroup: 'day2',
       dayHeading: 'DAY TWO',
-      dayDateLabel: 'Saturday, 17 January 2027',
+      dayDateLabel: 'Sunday, 17 January 2027',
       name: 'VARMALA',
       subtitle: 'The moment two hearts choose forever.',
       introDescription:
         'A beautiful morning, a shower of blessings and a moment that marks the beginning of a lifetime together. ❤️',
       timing: 'Morning',
-      dateTimeDisplay: 'Saturday, 17 January 2027 | Morning',
+      dateTimeDisplay: 'Sunday, 17 January 2027 | Morning',
       venue: 'Krishna Resort, Chikhli, Gujarat',
       description:
         'The Varmala ceremony is one of the most cherished moments of a wedding. As Vidhi and Yash exchange floral garlands, they welcome each other into a new chapter of life, symbolising love, acceptance and the promise of togetherness.\n\nSurrounded by the blessings of family and friends, this special moment will be the beginning of all the beautiful traditions and celebrations that follow. Come be a part of this heartfelt occasion and shower the couple with your love and blessings.',
@@ -202,13 +233,13 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       id: 'pheras',
       dayGroup: 'day2',
       dayHeading: 'DAY TWO',
-      dayDateLabel: 'Saturday, 17 January 2027',
-      name: 'PHERAS',
+      dayDateLabel: 'Sunday, 17 January 2027',
+      name: 'PHERE',
       subtitle: 'Seven sacred vows, two souls and one beautiful forever.',
       introDescription:
         "The moment we've all been waiting for — a celebration of love, promises and the beginning of a lifetime together. ❤️",
       timing: 'Afternoon & Evening',
-      dateTimeDisplay: 'Saturday, 17 January 2027 | Afternoon & Evening',
+      dateTimeDisplay: 'Sunday, 17 January 2027 | Afternoon & Evening',
       venue: 'Krishna Resort, Chikhli, Gujarat',
       description:
         'At the heart of every wedding lies the sacred Pheras. As Vidhi and Yash walk seven rounds around the holy fire, they make seven beautiful promises to stand by each other through every season of life. Each round represents a commitment of love, trust, respect, friendship and togetherness, marking the beginning of their journey as husband and wife.\n\nAs the celebrations unfold, we will also witness the heartfelt Vidaai — a moment filled with emotions, blessings, happy tears and the warmth of a family sending their daughter towards a beautiful new beginning.\n\nYour presence, love and blessings will make these moments even more special.',
