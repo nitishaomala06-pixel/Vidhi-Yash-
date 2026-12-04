@@ -46,10 +46,12 @@ export function GuestbookSection() {
       await submitWish(name, message, isPrivate);
 
       setSuccess(
-        isPrivate
-          ? 'Your private blessing has been saved. Thank you!'
-          : 'Thank you for your beautiful wishes! Your message will appear after approval.'
-      );
+  isPrivate
+    ? 'Thank you for your heartfelt wishes! Your message has been saved privately.'
+    : 'Thank you for your beautiful wishes! Your blessings are now part of our forever.'
+);
+
+await loadWishes();
 
       setName('');
       setMessage('');
@@ -156,7 +158,7 @@ export function GuestbookSection() {
           <p className="text-xs text-[#655057] mb-5">
             Private messages are visible only to authorised
             guestbook administrators. Public messages appear
-            after approval.
+            instantly.
           </p>
 
           <button
