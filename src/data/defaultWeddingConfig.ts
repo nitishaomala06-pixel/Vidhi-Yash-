@@ -73,7 +73,7 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
     {
       id: 'style-your-celebrations',
       title: 'STYLE YOUR CELEBRATIONS',
-      body: 'With five beautiful functions spread across two days, opt for light, breezy outfits for the daytime celebrations (Haldi, Baarat and Varmala), and bring out your glamorous, heavily embellished looks for the evening festivities (Sangeet and Phere).',
+      body: 'With Six beautiful functions spread across two days, opt for light, breezy outfits for the daytime celebrations (Haldi, Baarat and Varmala), and bring out your glamorous, heavily embellished looks for the evening festivities (Sangeet and Phere).',
     },
     {
       id: 'come-with-an-appetite',
@@ -122,6 +122,32 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
           isMulticolour: true,
         },
       ],
+      illustration: 'haldi',
+      themeVariant: 'haldi',
+      mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
+    },
+        {
+      id: 'pool-party',
+      dayGroup: 'day1',
+      dayHeading: 'DAY ONE',
+      dayDateLabel: 'Saturday, 16 January 2027',
+      name: 'POOL PARTY',
+      subtitle: 'A splash of happiness, laughter & unforgettable memories.',
+      introDescription:
+        'Let the celebrations make a splash! Get ready for refreshing poolside vibes, lively music and endless fun.',
+      timing: 'After Haldi',
+      dateTimeDisplay: 'Saturday, 16 January 2027 | After Haldi',
+      venue: 'Krishna Resort, Chikhli, Gujarat',
+      description:
+        'The celebrations continue with a refreshing poolside party filled with music, laughter, playful moments and beautiful memories.\n\nWhether you are making a splash or simply relaxing by the pool, soak in the happiness and enjoy every moment with your favourite people.\n\nGood vibes, sunny skies and memories to last a lifetime!',
+      dressCodeTitle: 'DRESS CODE',
+      dressCodeIntro:
+        'Breezy resort wear, tropical prints and comfortable poolside outfits.',
+      dressCodeLines: [
+        'Keep it cool, casual and effortlessly stylish!',
+        'Bring along a change of clothes if you plan to enjoy the pool.',
+      ],
+      swatches: [],
       illustration: 'haldi',
       themeVariant: 'haldi',
       mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
