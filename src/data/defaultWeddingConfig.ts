@@ -141,27 +141,19 @@ export const DEFAULT_WEDDING_CONFIG: WeddingConfig = {
       description:
         'Under the warm glow of candles and a dreamy coffee-inspired ambience, let the evening unfold into a celebration of love, music and togetherness. From heartfelt performances to dance-floor madness, every moment is meant to be enjoyed, celebrated and cherished.\n\nThis is your night to dress up, sparkle and shine!',
       dressCodeTitle: 'DRESS CODE',
-      dressCodeIntro: 'Glitter, sequins, anything that shines',
-      dressCodeLines: [
-        'Gowns & statement pieces, in gold or silver',
-        'Boys, indo-western works beautifully too',
-      ],
-      dressCodeClosingLines: [
-        'Come dressed to impress, ready to dance your heart out and create memories that will keep us smiling for years to come.',
-        "And don't forget to save some energy for the delicious dinner that awaits! ❤️",
-      ],
-      swatches: [
-        {
-          label: 'Gold',
-          color: 'linear-gradient(135deg, #B8860B 0%, #F5E0A3 48%, #C69B45 100%)',
-          isMetallic: true,
-        },
-        {
-          label: 'Silver',
-          color: 'linear-gradient(135deg, #9CA3AF 0%, #F3F4F6 50%, #6B7280 100%)',
-          isMetallic: true,
-        },
-      ],
+      dressCodeIntro: 'Any colour — preferably rich, dark shades.',
+dressCodeLines: [
+  'Indo-Western elegance with a glamorous twist.',
+  'Glitter, sequins, shimmer and everything that shines!',
+  'Statement outfits, stylish silhouettes and a little extra sparkle are always welcome.',
+  'Dress to dazzle, dance in style and let your personality shine through.',
+  '✨ Let your outfit sparkle as brightly as the celebration itself! ✨',
+],
+dressCodeClosingLines: [
+  'Come dressed to impress, ready to dance your heart out and create memories that will keep us smiling for years to come.',
+  "And don't forget to save some energy for the delicious dinner that awaits! ❤️",
+],
+swatches: [],
       illustration: 'sangeet',
       themeVariant: 'sangeet',
       mapQuery: 'Krishna Resort, Chikhli, Gujarat, India',
