@@ -202,8 +202,8 @@ export const CelebrationsSection: React.FC<CelebrationsSectionProps> = ({
           <div className="space-y-5">
             {/* Single Unified Dress Code Section */}
             <div
-              className={`border p-4 sm:p-5 space-y-3 ${
-                isSangeet
+className={`${event.id === 'yoga-session' ? 'hidden' : ''} border p-4 sm:p-5 space-y-3 ${
+  isSangeet
                   ? 'border-[#C69B45]/35 bg-[#2A1914]'
                   : isHaldi
                   ? 'border-[#EAB308]/40 bg-[#FEFBE8]'
